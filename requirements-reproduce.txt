@@ -1,0 +1,6 @@
+# CPU-only reproduction of the tables and tests (reproduce/reproduce_report.py); Python 3.13 used for the paper
+numpy==2.4.6
+scipy==1.16.3
+pandas==2.2.3
+scikit-learn==1.6.1
+statsmodels==0.15.0

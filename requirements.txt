@@ -1,0 +1,13 @@
+# Full notebooks. Versions of the Colab runtime (Tesla T4, CUDA 13.0) that produced the paper's results.
+# On Colab, torch/torchvision are preinstalled for its CUDA; do not reinstall them there.
+torch==2.14.1
+torchvision==0.29.1      # detector: fasterrcnn_resnet50_fpn, FasterRCNN_ResNet50_FPN_Weights.COCO_V1 (fasterrcnn_resnet50_fpn_coco-258fb6c6.pth)
+numpy==2.4.6
+scipy==1.16.3
+pandas==2.2.3
+scikit-learn==1.6.1
+statsmodels==0.15.0
+matplotlib>=3.8
+Pillow>=10.0
+tqdm>=4.66
+tabulate>=0.9

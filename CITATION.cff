@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you use this code or the data, please cite the paper and this software release."
+title: "Bayesian prototypes for calibrated few-shot object detection: code and reproduction scripts"
+type: software
+license: MIT
+authors:
+  - family-names: Omi
+    given-names: Md. Mushfiqul Haque
+    affiliation: "Department of Computer Science and Engineering, University of Dhaka"
+  - family-names: Karim
+    given-names: Md. Rezaul
+    affiliation: "Department of Computer Science and Engineering, University of Dhaka"
+repository-code: "https://github.com/Mushfiq-99/bayesian-prototype-fsod-calibration"
+doi: "10.5281/zenodo.XXXXXXX"
+version: "1.0.0"
+date-released: "2026-12-15"
+keywords:
+  - few-shot object detection
+  - calibration
+  - Bayesian prototypes
+  - temperature scaling
+  - Faster R-CNN
+  - explainability
+preferred-citation:
+  type: article
+  title: "Why do Bayesian prototypes calibrate few-shot object detectors? A shot-dependent shrinkage of similarity that needs no sampling"
+  authors:
+    - family-names: Omi
+      given-names: Md. Mushfiqul Haque
+    - family-names: Karim
+      given-names: Md. Rezaul
+  journal: "Royal Society Open Science"
+  year: 2026
+  status: submitted

@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+FSOD_Q2_outputs/
+work/
+paper_figures/out/
+*.zip
+*.pt
+*.pkl

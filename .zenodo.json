@@ -1,0 +1,15 @@
+{
+  "title": "Bayesian prototypes for calibrated few-shot object detection: code and reproduction scripts",
+  "upload_type": "software",
+  "description": "<p>Notebooks and scripts for the paper <i>Why do Bayesian prototypes calibrate few-shot object detectors? A shot-dependent shrinkage of similarity that needs no sampling</i> (Omi and Karim, submitted to Royal Society Open Science). Includes the Colab notebooks that train and evaluate a Bayesian prototype head on a frozen Faster R-CNN and on four foundation-model few-shot detectors (FSOD-VFM, DE-ViT, CD-ViTO, Grounding DINO), and a CPU-only script that recomputes every table and statistical test from the archived per-detection records (separate Zenodo data record).</p>",
+  "creators": [
+    {"name": "Omi, Md. Mushfiqul Haque", "affiliation": "University of Dhaka"},
+    {"name": "Karim, Md. Rezaul", "affiliation": "University of Dhaka"}
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "keywords": ["few-shot object detection", "calibration", "Bayesian prototypes", "temperature scaling", "Faster R-CNN", "explainability"],
+  "related_identifiers": [
+    {"identifier": "10.5281/zenodo.YYYYYYY", "relation": "isSupplementedBy", "resource_type": "dataset"}
+  ]
+}

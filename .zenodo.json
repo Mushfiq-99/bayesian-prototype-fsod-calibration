@@ -10,6 +10,6 @@
   "access_right": "open",
   "keywords": ["few-shot object detection", "calibration", "Bayesian prototypes", "temperature scaling", "Faster R-CNN", "explainability"],
   "related_identifiers": [
-    {"identifier": "10.5281/zenodo.YYYYYYY", "relation": "isSupplementedBy", "resource_type": "dataset"}
+    {"identifier": "10.5281/zenodo.25091794", "relation": "isSupplementedBy", "resource_type": "dataset"}
   ]
 }

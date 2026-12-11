@@ -9,7 +9,7 @@ A Bayesian prototype head reads region features from a frozen detector, models e
 | | DOI |
 |---|---|
 | This code (archived release) | `10.5281/zenodo.XXXXXXX` |
-| Data: per-detection records, trained heads, fitted parameters, reports | `10.5281/zenodo.YYYYYYY` |
+| Data: per-detection records, trained heads, fitted parameters, reports | [10.5281/zenodo.25091794](https://doi.org/10.5281/zenodo.25091794) |
 
 ## Repository layout
 

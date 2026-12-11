@@ -10,6 +10,7 @@ authors:
   - family-names: Karim
     given-names: Md. Rezaul
     affiliation: "Department of Computer Science and Engineering, University of Dhaka"
+doi: "10.5281/zenodo.25100962"
 repository-code: "https://github.com/Mushfiq-99/bayesian-prototype-fsod-calibration"
 version: "1.0.0"
 date-released: "2026-12-12"

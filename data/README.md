@@ -1,7 +1,20 @@
 # Data record layout
 
 The saved results are not in this repository; they are in the Zenodo data record (DOI in the main README).
-After unpacking both zips into one folder you get:
+The record holds these files, built by `tools/export_data_for_zenodo.ipynb`:
+
+| File | Contents |
+|---|---|
+| `fsod_records.zip` | Faster R-CNN records, progress files, fitted parameters, explanation records, reports |
+| `fsod_heads.zip` | Faster R-CNN trained heads |
+| `fm_FSOD-VFM.zip`, `fm_DE-ViT.zip`, `fm_GroundingDINO.zip` | foundation-model results, one archive per detector |
+| `MANIFEST.csv` | path, size and SHA-256 of every file inside every archive |
+| `ARCHIVES.csv` | size, MD5 and SHA-256 of each archive |
+| `environment_colab.txt` | package versions of the runtime |
+
+Unpack every archive into one folder (`DATA_ROOT`). The PASCAL VOC and CD-FSOD images are not in the record; download them from their original sources (main README).
+
+## Faster R-CNN (`fsod_records.zip`, `fsod_heads.zip`)
 
 ```
 FSOD_Q2_outputs/
@@ -31,9 +44,9 @@ FSOD_Q2_outputs/
 `MANIFEST.csv` lists every file with its size and SHA-256. The pickles hold plain Python and NumPy objects; load
 them with `pickle.load`. A head file is a PyTorch `state_dict` for the head defined in Cell 6 of the Faster R-CNN notebooks.
 
-## Foundation-model notebooks
+## Foundation models (`fm_<detector>.zip`)
 
-Each notebook writes to `DATA_ROOT/FSOD_FM_calibration/<detector>/`:
+Each archive unpacks to `FSOD_FM_calibration/<detector>/`, the folder the notebook writes to. With it in place under `DATA_ROOT` (and VOC 2012 in place as for a full run), run the cells listed in step 3 of the notebook's *Run* instructions instead of *Run all*: stage A is then not needed, so neither the detector, its weights nor a GPU is. Stage B, the reports and the further experiments load what is saved and compute only what is missing.
 
 ```
 cache/pool/, cache/train/     region features of support boxes and training images (head training)

@@ -48,7 +48,7 @@ The script prints one report and saves it, with CSV tables, under `FSOD_Q2_outpu
 - **PASCAL VOC 2012 trainval**, from the [official site](http://host.robots.ox.ac.uk/pascal/VOC/voc2012/), under `DATA_ROOT/Dataset/VOC/`. The notebooks search a few folder levels for `Annotations/`, `ImageSets/` and `JPEGImages/`.
 - **CD-FSOD targets** (ArTaxOr, NEU-DET, UODD), only for the cross-domain check, from the [CD-FSOD benchmark](https://yuqianfu.com/CDFSOD-benchmark), under `DATA_ROOT/Dataset/CDFSOD/` (archives or extracted).
 - **Class index.** The episodes are drawn from a cached per-class index, `DATA_ROOT/voc_cache/voc2012_*_index.pkl`. The Faster R-CNN notebooks build it on the first run; the foundation-model notebooks reuse it, which makes their episodes identical to the Faster R-CNN episodes.
-- **Saved results (optional).** Unpack `fsod_heads.zip` and `fsod_records.zip` from the data record into `DATA_ROOT`. The notebooks then load every head, fitted parameter and record and compute only what is missing.
+- **Saved results (optional).** Unpack the archives of the data record into `DATA_ROOT`: `fsod_records.zip` and `fsod_heads.zip` for the Faster R-CNN notebooks, `fm_<detector>.zip` for the foundation-model notebooks. The notebooks then load every head, fitted parameter, cached detection and record, and compute only what is missing. With `fm_<detector>.zip` in place, everything after stage A runs on a CPU without the detector (step 3 of each foundation-model notebook's *Run* instructions).
 
 ### Paths
 

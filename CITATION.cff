@@ -11,19 +11,18 @@ authors:
     given-names: Md. Rezaul
     affiliation: "Department of Computer Science and Engineering, University of Dhaka"
 repository-code: "https://github.com/Mushfiq-99/bayesian-prototype-fsod-calibration"
-doi: "10.5281/zenodo.XXXXXXX"
 version: "1.0.0"
-date-released: "2026-12-15"
+date-released: "2026-12-12"
 keywords:
   - few-shot object detection
   - calibration
   - Bayesian prototypes
   - temperature scaling
-  - Faster R-CNN
-  - explainability
+  - foundation models
+  - PASCAL VOC
 preferred-citation:
   type: article
-  title: "Why do Bayesian prototypes calibrate few-shot object detectors? A shot-dependent shrinkage of similarity that needs no sampling"
+  title: "What Bayesian prototypes do to the calibration of few-shot object detectors: a length effect, not averaging"
   authors:
     - family-names: Omi
       given-names: Md. Mushfiqul Haque

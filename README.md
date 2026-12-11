@@ -2,7 +2,7 @@
 
 Code and notebooks for
 
-> Md. Mushfiqul Haque Omi and Md. Rezaul Karim. *Why do Bayesian prototypes calibrate few-shot object detectors? A shot-dependent shrinkage of similarity that needs no sampling.* Submitted to Royal Society Open Science, 2026.
+> Md. Mushfiqul Haque Omi and Md. Rezaul Karim. *What Bayesian prototypes do to the calibration of few-shot object detectors: a length effect, not averaging.* Submitted to Royal Society Open Science, 2026.
 
 A Bayesian prototype head reads region features from a frozen detector, models each class as a Gaussian whose spread shrinks as 1/K, and scores each region against sampled prototypes. The paper shows that its calibration gain comes almost entirely from a closed-form shrinkage of the cosine similarity, `kappa = |mu| / sqrt(|mu|^2 + tr Sigma)`, not from averaging over samples. The head is studied on a frozen Faster R-CNN and then attached to three foundation-model few-shot detectors (FSOD-VFM, DE-ViT, Grounding DINO).
 

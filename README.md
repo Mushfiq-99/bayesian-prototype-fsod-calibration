@@ -8,7 +8,7 @@ A Bayesian prototype head reads region features from a frozen detector, models e
 
 | | DOI |
 |---|---|
-| This code (archived release) | [10.5281/zenodo.25100962](https://doi.org/10.5281/zenodo.25100962) |
+| This code (archived releases) | v1.0.0: [10.5281/zenodo.25100962](https://doi.org/10.5281/zenodo.25100962); later versions are listed on that record's Zenodo page |
 | Data: per-detection records, trained heads, fitted parameters, reports | [10.5281/zenodo.25091794](https://doi.org/10.5281/zenodo.25091794) |
 
 ## Repository layout
@@ -75,6 +75,8 @@ Every notebook is *Run all*-safe: each finished unit is written to disk at once 
 | `03_baselines_statistics_timing` | other calibration measures and run-level tests (R1); length-corrected and per-K baselines, penalty decomposition, T = 10 / 200 (R2); timing (R3); explanation checks with added baselines (R4) | 01 | about 3 h |
 | `04_no_cutoff_evaluation` | every method without the 0.5 cut-off (R6); κ, fitted σ0², F6–F8 | 01, 03 | about 2 h |
 | `05_head_level_statistics` | tests with the 15 trained heads as units, mixed models, equal-mass ECE | 03, 04 | CPU, minutes |
+| `06_pseudo_novel_refit` | per-shot calibrators refitted on familiar or pseudo-novel fitting episodes only, applied to the saved no-cut-off records (supplement S6) | 01, 03, 04 | about 30 min, then CPU |
+| `07_base_only_detector` | the core comparison repeated on TFA's base-only Faster R-CNN detectors (ResNet-101 FPN, detectron2), queries from VOC 2007 test (supplement S7); self-contained | VOC 2012, VOC 2007 test | 2–3 h |
 
 **Foundation models** (`notebooks/foundation_models/`, independent of each other)
 
@@ -95,9 +97,10 @@ Each runs a smoke test first (`SMOKE = True`), then stage A on the GPU (the froz
 | Calibration and accuracy | 01 (FW-1, FW-2); 03 (R1, R2); 05 |
 | Calibration without the score cut-off | 04 (R6, R6-REPORT A–B); 01 (ABL-2) |
 | Where the gain comes from | 03 (R2, R2-REPORT); 04 (R6-REPORT C) |
-| Confidence that follows the support set | 01 (FW-REPORT, F8); 04 (R6-REPORT E) |
+| Confidence that follows the support set | 01 (FW-REPORT, F8); 04 (R6-REPORT E); 06 (PNF-4) |
 | Extensions that did not help | 01 (FW-REPORT, FW-ALL) |
 | The joint calibration and ranking loss | 01 (FW-2, ABL, ABL-REPORT) |
+| A detector that was never trained on the novel classes | 07 (BO-9) |
 | Cross-domain check | 01 (FW-3, FW-REPORT); 04 (R6-REPORT F) |
 | Explanations | 02; 03 (R4) |
 | Implementation (wall-clock time) | 03 (R3) |

@@ -9,7 +9,7 @@ A Bayesian prototype head reads region features from a frozen detector, models e
 | | DOI |
 |---|---|
 | This code (archived releases) | v1.1.0 (cited in the paper): [10.5281/zenodo.25189561](https://doi.org/10.5281/zenodo.25189561); v1.0.0: [10.5281/zenodo.25100962](https://doi.org/10.5281/zenodo.25100962) |
-| Data: per-detection records, trained heads, fitted parameters, reports | [10.5281/zenodo.25091794](https://doi.org/10.5281/zenodo.25091794) |
+| Data: per-detection records, trained heads, fitted parameters, reports | version 2 (cited in the paper): [10.5281/zenodo.25191980](https://doi.org/10.5281/zenodo.25191980); version 1: [10.5281/zenodo.25091794](https://doi.org/10.5281/zenodo.25091794) |
 
 ## Repository layout
 
@@ -48,7 +48,7 @@ The script prints one report and saves it, with CSV tables, under `FSOD_Q2_outpu
 - **PASCAL VOC 2012 trainval**, from the [official site](http://host.robots.ox.ac.uk/pascal/VOC/voc2012/), under `DATA_ROOT/Dataset/VOC/`. The notebooks search a few folder levels for `Annotations/`, `ImageSets/` and `JPEGImages/`.
 - **CD-FSOD targets** (ArTaxOr, NEU-DET, UODD), only for the cross-domain check, from the [CD-FSOD benchmark](https://yuqianfu.com/CDFSOD-benchmark), under `DATA_ROOT/Dataset/CDFSOD/` (archives or extracted).
 - **Class index.** The episodes are drawn from a cached per-class index, `DATA_ROOT/voc_cache/voc2012_*_index.pkl`. The Faster R-CNN notebooks build it on the first run; the foundation-model notebooks reuse it, which makes their episodes identical to the Faster R-CNN episodes.
-- **Saved results (optional).** Unpack the archives of the data record into `DATA_ROOT`: `fsod_records.zip` and `fsod_heads.zip` for the Faster R-CNN notebooks, `fm_<detector>.zip` for the foundation-model notebooks. The notebooks then load every head, fitted parameter, cached detection and record, and compute only what is missing. With `fm_<detector>.zip` in place, everything after stage A runs on a CPU without the detector (step 3 of each foundation-model notebook's *Run* instructions).
+- **Saved results (optional).** Unpack the archives of the data record into `DATA_ROOT`: `fsod_records.zip` and `fsod_heads.zip` for the Faster R-CNN notebooks, `fm_<detector>.zip` for the foundation-model notebooks, and `fsod_revision_r2.zip` (data record version 2) for notebooks 06 and 07: it holds the base-only run's heads, fits, per-episode records and report (`FSOD_Q2_outputs/base_only_v1/`) and the fitted values and tables of the pseudo-novel refit (`.../revision/pnfit/`). The notebooks then load every head, fitted parameter, cached detection and record, and compute only what is missing. With `fm_<detector>.zip` in place, everything after stage A runs on a CPU without the detector (step 3 of each foundation-model notebook's *Run* instructions).
 
 ### Paths
 

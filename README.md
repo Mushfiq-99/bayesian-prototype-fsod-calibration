@@ -93,18 +93,19 @@ Each runs a smoke test first (`SMOKE = True`), then stage A on the GPU (the froz
 
 | Paper section | Notebook (cell) |
 |---|---|
-| Fitted parameters | faster_rcnn/01 (FW-1, FW-2); 04 (R6-REPORT D) |
-| Calibration and accuracy | 01 (FW-1, FW-2); 03 (R1, R2); 05 |
-| Calibration without the score cut-off | 04 (R6, R6-REPORT A–B); 01 (ABL-2) |
-| Where the gain comes from | 03 (R2, R2-REPORT); 04 (R6-REPORT C) |
-| Confidence that follows the support set | 01 (FW-REPORT, F8); 04 (R6-REPORT E); 06 (PNF-4) |
-| Extensions that did not help | 01 (FW-REPORT, FW-ALL) |
-| The joint calibration and ranking loss | 01 (FW-2, ABL, ABL-REPORT) |
-| A detector that was never trained on the novel classes | 07 (BO-9) |
-| Cross-domain check | 01 (FW-3, FW-REPORT); 04 (R6-REPORT F) |
-| Explanations | 02; 03 (R4) |
-| Implementation (wall-clock time) | 03 (R3) |
-| Results: foundation-model detectors | FM1, FM2, FM4 (REPORT, SUPPLEMENT, MATCHED, FURTHER EXPERIMENTS) |
+| Results (a): main results at a glance (table 3) | all of the below |
+| Results (b)(i): fitted parameters | faster_rcnn/01 (FW-1, FW-2); 04 (R6-REPORT D) |
+| (b)(ii) Main results: calibration above the score cut-off | 01 (FW-1, FW-2); 03 (R1, R2); 05 |
+| (b)(iii) Main results: every box scored | 04 (R6, R6-REPORT A–B); 01 (ABL-2) |
+| (b)(iv) Ablation: where the gain comes from | 03 (R2, R2-REPORT); 04 (R6-REPORT C) |
+| (b)(v) Case study: confidence that follows the support set | 01 (FW-REPORT, F8); 04 (R6-REPORT E); 06 (PNF-4) |
+| (b)(vi) Ablation: extensions that did not help | 01 (FW-REPORT, FW-ALL) |
+| (b)(vii) Ablation: the joint calibration and ranking loss | 01 (FW-2, ABL, ABL-REPORT) |
+| (b)(viii) Robustness: a detector never trained to detect the novel classes | 07 (BO-9) |
+| (b)(ix) Robustness: other domains | 01 (FW-3, FW-REPORT); 04 (R6-REPORT F) |
+| (b)(x) Explanations | 02; 03 (R4) |
+| Experimental setup (e): settings and implementation (wall-clock time) | 03 (R3) |
+| Results (c): foundation-model detectors, all parts | FM1, FM2, FM4 (REPORT, SUPPLEMENT, MATCHED, FURTHER EXPERIMENTS) |
 
 ## Notes
 
